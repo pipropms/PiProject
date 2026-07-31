@@ -1,0 +1,32 @@
+{
+    "lots": [
+        {
+            "name": "Génie Civil — Gros Œuvre",
+            "description": "Contrôle des travaux de structure : terrassement, fouilles, bétonnage, ferraillage, coffrage."
+        },
+        {
+            "name": "Génie Civil — Second Œuvre",
+            "description": "Contrôle des travaux de finition : maçonnerie, enduit, étanchéité, revêtements, peinture, menuiserie."
+        },
+        {
+            "name": "Voirie et Réseaux Divers  (VRD)",
+            "description": "Contrôle des réseaux extérieurs : assainissement, regards, bordures, caniveaux et voiries."
+        },
+        {
+            "name": "Climatisation",
+            "description": "Contrôle de l'installation des canalisations et appareillages de climatisation (unités intérieures, extérieures, CTA)."
+        },
+        {
+            "name": "Fluides",
+            "description": "Contrôle des réseaux de fluides : canalisations eau, air, gaz et appareillages (robinetterie, groupes, chauffage)."
+        },
+        {
+            "name": "Électrique",
+            "description": "Contrôle des travaux électriques : foretage, câblage, appareils de commande et lustrerie."
+        },
+        {
+            "name": "Structure Métallique",
+            "description": "Contrôle de la structure métallique : fabrication, montage, peinture, couverture, bardage et galvanisation."
+        }
+    ]
+}

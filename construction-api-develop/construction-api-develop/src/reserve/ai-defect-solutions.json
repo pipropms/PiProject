@@ -1,0 +1,77 @@
+{
+  "Présence d'humidité": {
+    "steps": [
+      "Identifier la source d'humidité.",
+      "Nettoyer la surface touchée.",
+      "Traiter avec un produit anti-humidité.",
+      "Laisser sécher complètement.",
+      "Appliquer une protection adaptée."
+    ],
+    "pdf": "assets/humidite.pdf"
+  },
+
+  "Fissure importante": {
+    "steps": [
+      "Sécuriser la zone.",
+      "Mesurer la fissure.",
+      "Vérifier si elle est structurelle.",
+      "Appliquer une réparation adaptée.",
+      "Contrôler après séchage."
+    ],
+    "pdf": "assets/fissure_importante.pdf"
+  },
+
+  "Fissure légère": {
+    "steps": [
+      "Nettoyer la fissure.",
+      "Appliquer un enduit.",
+      "Laisser sécher.",
+      "Poncer la surface.",
+      "Repeindre si nécessaire."
+    ],
+    "pdf": "assets/fissure_legere.pdf"
+  },
+
+  "Aucun défaut": {
+    "steps": [
+      "Aucun défaut détecté.",
+      "Effectuer une vérification visuelle.",
+      "Archiver la réserve.",
+      "Continuer le suivi normal."
+    ],
+    "pdf": "assets/deterioration_beton.pdf"
+  },
+
+  "Dégradation de surface": {
+    "steps": [
+      "Retirer les parties abîmées.",
+      "Nettoyer la surface.",
+      "Appliquer un primaire.",
+      "Réparer avec un enduit.",
+      "Appliquer la finition."
+    ],
+    "pdf": "assets"
+  },
+
+  "Détérioration du béton": {
+    "steps": [
+      "Retirer les parties friables.",
+      "Nettoyer le béton.",
+      "Traiter les armatures visibles.",
+      "Appliquer un mortier de réparation.",
+      "Protéger la surface."
+    ],
+    "pdf": "assets/deterioration_beton.pdf"
+  },
+
+  "Trace ou tache": {
+    "steps": [
+      "Identifier l'origine de la tache.",
+      "Nettoyer avec un produit adapté.",
+      "Rincer la surface.",
+      "Vérifier la disparition complète.",
+      "Appliquer une protection si nécessaire."
+    ],
+    "pdf": "assets/trace_tache.pdf"
+  }
+}

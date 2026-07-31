@@ -1,0 +1,107 @@
+[
+    {
+        "organisation": {
+            "name": "Alpha Construction",
+            "description": "Spécialisée dans les travaux de gros œuvre et de génie civil.",
+            "organismeType": "Entreprise d'Exécution"
+        }
+    },
+    {
+        "organisation": {
+            "name": "BTP Horizon",
+            "description": "Entreprise générale de bâtiment et travaux publics.",
+            "organismeType": "Entreprise d'Exécution"
+        }
+    },
+    {
+        "organisation": {
+            "name": "Omega Bâtisseurs",
+            "description": "Construction de bâtiments résidentiels et commerciaux.",
+            "organismeType": "Entreprise d'Exécution"
+        }
+    },
+    {
+        "organisation": {
+            "name": "SudBTP",
+            "description": "Entreprise régionale spécialisée en travaux publics.",
+            "organismeType": "Entreprise d'Exécution"
+        }
+    },
+    {
+        "organisation": {
+            "name": "NordConstruct",
+            "description": "Acteur majeur de la construction dans le nord du pays.",
+            "organismeType": "Entreprise d'Exécution"
+        }
+    },
+    {
+        "organisation": {
+            "name": "Delta Ingénierie",
+            "description": "Bureau d'études techniques en structures et infrastructures.",
+            "organismeType": "Bureau d'Études"
+        }
+    },
+    {
+        "organisation": {
+            "name": "Structura SA",
+            "description": "Bureau d'études en béton armé et charpentes métalliques.",
+            "organismeType": "Bureau d'Études"
+        }
+    },
+    {
+        "organisation": {
+            "name": "GéoSol",
+            "description": "Études géotechniques et fondations spéciales.",
+            "organismeType": "Bureau d'Études"
+        }
+    },
+    {
+        "organisation": {
+            "name": "SkyLine Ingénierie",
+            "description": "Études et conception d'immeubles de grande hauteur.",
+            "organismeType": "Bureau d'Études"
+        }
+    },
+    {
+        "organisation": {
+            "name": "TechBTP",
+            "description": "Solutions techniques innovantes pour le bâtiment.",
+            "organismeType": "Bureau d'Études"
+        }
+    },
+    {
+        "organisation": {
+            "name": "SafetyBuild",
+            "description": "Contrôle et sécurité sur chantiers de construction.",
+            "organismeType": "Bureau de Contrôle"
+        }
+    },
+    {
+        "organisation": {
+            "name": "ControlTech",
+            "description": "Vérification technique des ouvrages et installations.",
+            "organismeType": "Bureau de Contrôle"
+        }
+    },
+    {
+        "organisation": {
+            "name": "NormesBTP",
+            "description": "Contrôle de conformité aux normes de construction.",
+            "organismeType": "Bureau de Contrôle"
+        }
+    },
+    {
+        "organisation": {
+            "name": "QualiBâti",
+            "description": "Audit qualité et inspection des travaux de bâtiment.",
+            "organismeType": "Bureau de Contrôle"
+        }
+    },
+    {
+        "organisation": {
+            "name": "VerifPro",
+            "description": "Contrôle technique réglementaire des structures.",
+            "organismeType": "Bureau de Contrôle"
+        }
+    }
+]

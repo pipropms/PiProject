@@ -1,0 +1,149 @@
+name: constructionflutter
+description: "PI Project - Construction Management Application"
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.1 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  get: ^4.6.5
+  http: ^1.1.0
+  flutter_localizations:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.6
+
+  # Social Authentication
+  google_sign_in: ^6.2.1
+  sign_in_with_apple: ^5.0.0
+  crypto: ^3.0.3
+  url_launcher: ^6.3.1
+  flutter_web_auth_2: ^4.0.2
+  webview_flutter: ^4.4.2
+
+  # Firebase
+  firebase_core: ^2.24.2
+  firebase_messaging: ^14.7.10
+  flutter_local_notifications: ^17.0.0
+  permission_handler: ^11.2.0
+
+  # PDF
+  pdf: ^3.10.4
+  path_provider: ^2.1.0
+  photo_view: ^0.14.0
+  printing: ^5.14.0
+  flutter_pdfview: 1.3.2
+  syncfusion_flutter_pdfviewer: ^27.2.2
+
+  # Network
+  dio: ^5.4.1
+  connectivity_plus: ^5.0.2
+  internet_connection_checker: ^1.0.0+1
+
+  # UI
+  dotted_border: ^2.1.0
+  modal_bottom_sheet: ^3.0.0
+  flutter_svg: ^2.0.10+1
+  flutter_slider_drawer: ^3.0.2
+  flutter_spinkit: 5.1.0
+  awesome_dialog: ^3.2.0
+  logger: ^2.1.0
+  flutter_image_slideshow: ^0.1.6
+  fluentui_system_icons: ^1.1.234
+  flutter_staggered_grid_view: ^0.7.0
+  shimmer: ^3.0.0
+  fl_chart: ^0.66.0
+  percent_indicator: ^4.2.3
+  badges: ^3.1.2
+  flutter_advanced_avatar: ^1.5.0
+  flutter_otp_text_field: ^1.1.3+2
+  dropdown_button2: ^2.3.9
+  cached_network_image: ^3.3.1
+  zoom_widget: ^2.0.1
+  should_rebuild: 1.0.1
+
+  # Maps
+  flutter_osm_plugin: ^1.3.8
+  geolocator: ^12.0.0
+  geocoding: ^3.0.0
+  flutter_map: ^6.1.0
+  latlong2: ^0.9.1
+  # Data
+  json_annotation: ^4.8.1
+  hive_flutter: ^1.1.0
+  dartz: ^0.10.1
+  tuple:
+  shared_preferences: ^2.2.2
+  collection: ^1.18.0
+  flutter_cache_manager: ^3.3.0
+
+  # Files
+  file_picker: ^7.0.0
+  file_selector: ^1.0.3
+
+  # Date
+  jiffy: ^6.2.0
+  intl: ^0.20.2
+  timeago: ^3.7.0
+
+  # Calendar
+  syncfusion_flutter_calendar: ^27.2.2
+
+  # Links
+  uni_links: any
+
+  # AI Detection
+  tflite_flutter: ^0.12.1
+  image_picker: ^1.0.0
+  image: ^4.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+  get_it: ^7.6.7
+
+dependency_overrides:
+  # expand_widget:
+  #   git:
+  #     url: https://github.com/pipropms/construction-overridden-dependencies.git
+  #     path: expand_construction
+  #     ref: f659a62
+  # stepper_a:
+  #   git:
+  #     url: https://github.com/pipropms/construction-overridden-dependencies.git
+  #     path: stepper_construction
+  #     ref: f659a62
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
+    - assets/images/
+    - assets/plan/
+    - assets/pdfjs/web/
+    - assets/pdfs/
+    - assets/PI_PROJECT_FINAL_COVER.pdf
+    - assets/ml/building_defect_model.tflite
+    - assets/ml/labels.txt
+
+  fonts:
+    - family: Helvetica
+      fonts:
+        - asset: assets/fonts/helvetica-bold.ttf
+        - asset: assets/fonts/helvetica.ttf
+
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/poppins-regular.ttf
+        - asset: assets/fonts/poppins-semi_bold.ttf
+          weight: 600
+        - asset: assets/fonts/poppins-bold.ttf

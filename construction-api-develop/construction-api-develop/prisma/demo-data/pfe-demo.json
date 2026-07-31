@@ -1,0 +1,231 @@
+{
+  "tag": "pfe-demo",
+  "loginPassword": "Pfe@2026",
+  "company": {
+    "name": "PI Project PFE Demo",
+    "organismeType": "Entreprise generale",
+    "billingEmail": "demo.pfe@piproject.local"
+  },
+  "organization": {
+    "name": "Bureau de Controle PFE Demo",
+    "description": "Donnees de demonstration pour captures PFE - pfe-demo",
+    "organismeType": "Bureau de controle"
+  },
+  "users": [
+    {
+      "firstname": "Nour",
+      "lastname": "Ben Salem",
+      "email": "admin.pfe@demo.local",
+      "phone": "+216 20 100 200",
+      "function": "Chef de projet",
+      "role": "owner",
+      "isAdmin": true
+    },
+    {
+      "firstname": "Yassine",
+      "lastname": "Mansouri",
+      "email": "conducteur.pfe@demo.local",
+      "phone": "+216 22 300 400",
+      "function": "Conducteur de travaux",
+      "role": "chef_de_projet"
+    },
+    {
+      "firstname": "Ines",
+      "lastname": "Trabelsi",
+      "email": "architecte.pfe@demo.local",
+      "phone": "+216 24 500 600",
+      "function": "Architecte",
+      "role": "member"
+    }
+  ],
+  "project": {
+    "name": "Residence Les Jasmins - PFE Demo",
+    "color": "#FF7A00",
+    "description": "Projet de demonstration pour rapport PFE - pfe-demo",
+    "startDate": "2026-01-15T00:00:00.000Z",
+    "endDate": "2026-10-30T00:00:00.000Z",
+    "budget": 850000,
+    "localisation": "Ariana, Tunisie",
+    "latitude": "36.8665",
+    "longitude": "10.1647",
+    "delai": 10,
+    "delai_unity": "mois",
+    "isActive": true
+  },
+  "lots": [
+    {
+      "name": "Gros oeuvre - PFE Demo",
+      "description": "Fondations, poteaux, poutres et dalles",
+      "tasks": [
+        {
+          "name": "Controle ferraillage fondations - PFE Demo",
+          "description": "Verification du diametre et de l'espacement des aciers",
+          "controls": [
+            "Plan de ferraillage valide",
+            "Enrobage conforme",
+            "Reception avant coulage"
+          ]
+        },
+        {
+          "name": "Coulage beton RDC - PFE Demo",
+          "description": "Suivi du coulage et controle du beton",
+          "controls": [
+            "Bon de livraison beton",
+            "Essai slump",
+            "Eprouvettes prelevees"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Second oeuvre - PFE Demo",
+      "description": "Cloisons, enduits, peinture et finitions",
+      "tasks": [
+        {
+          "name": "Pose cloisons et enduits - PFE Demo",
+          "description": "Controle alignement, aplomb et qualite de finition",
+          "controls": [
+            "Cloisons conformes",
+            "Enduit sans fissures",
+            "Nettoyage zone termine"
+          ]
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "name": "Ferraillage semelles S1-S4 - PFE Demo",
+      "description": "Preparation et controle avant coulage",
+      "zone": "Sous-sol",
+      "delai": 5,
+      "delai_unity": "jours",
+      "status": "En cours",
+      "assigneeEmail": "conducteur.pfe@demo.local",
+      "taskName": "Controle ferraillage fondations - PFE Demo"
+    },
+    {
+      "name": "Coulage dalle RDC - PFE Demo",
+      "description": "Coulage beton et controle qualite",
+      "zone": "RDC",
+      "delai": 2,
+      "delai_unity": "jours",
+      "status": "Termine",
+      "assigneeEmail": "conducteur.pfe@demo.local",
+      "taskName": "Coulage beton RDC - PFE Demo"
+    },
+    {
+      "name": "Controle cloisons niveau 1 - PFE Demo",
+      "description": "Verification des reserves et finitions",
+      "zone": "Niveau 1",
+      "delai": 4,
+      "delai_unity": "jours",
+      "status": "A faire",
+      "assigneeEmail": "architecte.pfe@demo.local",
+      "taskName": "Pose cloisons et enduits - PFE Demo"
+    }
+  ],
+  "folders": [
+    {
+      "name": "Plans execution - PFE Demo",
+      "files": [
+        {
+          "name": "Plan fondations PFE Demo.pdf",
+          "path": "/demo/plans/plan-fondations.pdf",
+          "size": "2.4 MB"
+        },
+        {
+          "name": "Planning general PFE Demo.xlsx",
+          "path": "/demo/plannings/planning-general.xlsx",
+          "size": "850 KB"
+        }
+      ]
+    }
+  ],
+  "zones": [
+    {
+      "name": "Sous-sol",
+      "description": "Zone fondations et locaux techniques"
+    },
+    {
+      "name": "RDC",
+      "description": "Hall, parking et commerces"
+    },
+    {
+      "name": "Niveau 1",
+      "description": "Appartements et circulation commune"
+    }
+  ],
+  "events": [
+    {
+      "title": "Reunion chantier semaine 12 - PFE Demo",
+      "description": "Suivi avancement, points bloquants et decisions",
+      "zone": "Salle reunion",
+      "date": "2026-03-25T09:00:00.000Z",
+      "startHour": "09:00",
+      "endHour": "10:30",
+      "sections": [
+        {
+          "title": "Avancement",
+          "description": "Gros oeuvre a 65%, second oeuvre en preparation",
+          "items": [
+            "Validation ferraillage semelles S1-S4",
+            "Preparation coulage dalle RDC"
+          ]
+        },
+        {
+          "title": "Points a traiter",
+          "description": "Coordination architecte et entreprise",
+          "items": [
+            "Mettre a jour le plan cloisons niveau 1",
+            "Confirmer livraison menuiserie aluminium"
+          ]
+        }
+      ],
+      "pv": {
+        "nom": "PV Reunion chantier semaine 12 - PFE Demo",
+        "zone": "Salle reunion",
+        "comment": "PV genere pour demonstration PFE",
+        "objections": [
+          "Corriger l'emplacement de deux prises au niveau 1"
+        ]
+      }
+    }
+  ],
+  "reserves": [
+    {
+      "nom": "Reserve fissure enduit chambre A101 - PFE Demo",
+      "declaration": "Microfissure visible apres sechage de l'enduit",
+      "priority": "Moyenne",
+      "status": "En cours",
+      "localisation": "Niveau 1 - Chambre A101",
+      "aiConfidence": 0.86,
+      "aiDefectLabel": "Fissure enduit",
+      "markers": [
+        {
+          "pageNumber": 1,
+          "positionX": 42.5,
+          "positionY": 58.2
+        }
+      ]
+    },
+    {
+      "nom": "Reserve nettoyage zone RDC - PFE Demo",
+      "declaration": "Zone non nettoyee apres intervention",
+      "priority": "Faible",
+      "status": "A verifier",
+      "localisation": "RDC - Hall principal",
+      "aiConfidence": 0.73,
+      "aiDefectLabel": "Nettoyage"
+    }
+  ],
+  "journal": {
+    "meteo": "Ensoleille",
+    "ressources": "8 ouvriers, 1 chef d'equipe, 1 grue mobile",
+    "travaux": "Ferraillage semelles et preparation coulage dalle RDC",
+    "materiaux": "Acier HA12, beton C25/30, coffrage bois",
+    "essaisControle": "Controle enrobage et essai affaissement",
+    "observations": "Avancement conforme au planning previsionnel",
+    "status": "LOCKED"
+  }
+}

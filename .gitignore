@@ -1,0 +1,37 @@
+﻿# Flutter / Dart
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/build/
+
+# Android / Gradle
+**/.gradle/
+**/.gradle-cache/
+**/local.properties
+
+# Node.js / NestJS
+**/node_modules/
+**/dist/
+**/.env
+**/.env.*
+
+# IDE
+**/.idea/
+**/.vscode/
+
+# Logs et fichiers temporaires
+**/*.log
+**/hs_err_pid*
+**/replay_pid*
+**/*.bak
+
+# Sauvegardes de base de données
+**/*backup*.sql
+
+# Système
+.DS_Store
+Thumbs.db
+
+# Google/Firebase private credentials
+**/serviceAccountKey.json
+**/*service-account*.json
