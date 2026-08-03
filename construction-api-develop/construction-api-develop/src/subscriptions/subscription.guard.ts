@@ -3,6 +3,7 @@ import {
   ExecutionContext,
   ForbiddenException,
   Injectable,
+  UnauthorizedException,
 } from '@nestjs/common';
 import { Request } from 'express';
 import * as jwt from 'jsonwebtoken';
@@ -26,9 +27,18 @@ export class SubscriptionGuard implements CanActivate {
       return true;
     }
 
+    const isPaymentStatusRoute = this.isPaymentStatusRoute(request);
     const userId = this.resolveUserId(request);
     if (!userId) {
+      if (isPaymentStatusRoute) {
+        throw new UnauthorizedException();
+      }
+
       throw new ForbiddenException(SUBSCRIPTION_EXPIRED_MESSAGE);
+    }
+
+    if (isPaymentStatusRoute) {
+      return true;
     }
 
     const hasActiveSubscription =
@@ -205,11 +215,18 @@ export class SubscriptionGuard implements CanActivate {
       return true;
     }
 
-    if (method === 'PUT' && path === '/user-subscription/payment-status') {
-      return true;
+    return false;
+  }
+
+  private isPaymentStatusRoute(request: AuthenticatedRequest): boolean {
+    const method = request.method.toUpperCase();
+    let path = this.normalizePath(request.path || request.url || '');
+
+    if (path.startsWith('/api/')) {
+      path = this.normalizePath(path.substring('/api'.length));
     }
 
-    return false;
+    return method === 'PUT' && path === '/user-subscription/payment-status';
   }
 
   private normalizePath(path: string): string {

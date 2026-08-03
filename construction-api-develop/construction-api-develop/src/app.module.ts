@@ -169,6 +169,7 @@ export class AppModule implements NestModule {
         { path: 'plannings/*', method: RequestMethod.ALL },
         { path: 'subscriptions', method: RequestMethod.ALL },
         { path: 'subscriptions/*', method: RequestMethod.ALL },
+        { path: 'user-subscription/payment-status', method: RequestMethod.PUT },
         { path: 'company', method: RequestMethod.ALL },
       );
   }
